@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Timetable</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e67e22;
+        }
+        .university {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        .program {
+            font-size: 1.3em;
+            color: #34495e;
+            margin-bottom: 15px;
+        }
+        .event-details {
+            font-size: 1.1em;
+            color: #2c3e50;
+            line-height: 1.8;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin: 20px 0;
+        }
+        .timetable {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            border-collapse: collapse;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .timetable th, .timetable td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        .timetable th {
+            background-color: #e67e22; /* Orange header color */
+            color: white;
+        }
+        .timetable tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        .timetable tr:hover {
+            background-color: #fff3e0; /* Light orange hover effect */
+        }
+        .start-time {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="university">Hong Kong Baptist University</div>
+        <div class="program">Master of Science in Data Analytics and Business Economics</div>
+        <div class="event-details">
+            Date: Nov 06<br>
+            Time: 6:30pm - 9:20pm
+        </div>
+    </div>
+
+    <h1>Class Timetable</h1>
+    <table class="timetable">
+        <tr>
+            <th>Time</th>
+            <th>Activity</th>
+        </tr>
+        <tr>
+            <td class="start-time">6:30pm</td>
+            <td>Class start</td>
+        </tr>
+        <tr>
+            <td>6:40pm - 6:45pm</td>
+            <td>Concept of Strategic Management and Balance Score Card</td>
+        </tr>
+        <tr>
+            <td>6:45pm - 6:55pm</td>
+            <td>Introduction of Analytic Hierarchy Process</td>
+        </tr>
+        <tr>
+            <td>6:55pm - 7:25pm</td>
+            <td>Introduction of Level 2 and review of Level 1 Result</td>
+        </tr>
+        <tr>
+            <td>7:25pm - 7:35pm</td>
+            <td>Result debrief and invite team for sharing their business decision</td>
+        </tr>
+        <tr>
+            <td>7:35pm - 7:50pm</td>
+            <td>Round 2 of Level 2</td>
+        </tr>
+        <tr>
+            <td>7:50pm - 8:00pm</td>
+            <td>Result debrief and invite team for sharing their business decision</td>
+        </tr>
+        <tr>
+            <td>8:00pm - 8:15pm</td>
+            <td>Round 3 of Level 2</td>
+        </tr>
+        <tr>
+            <td>8:15pm - 8:25pm</td>
+            <td>Result debrief and invite team for sharing their business decision</td>
+        </tr>
+        <tr>
+            <td>8:25pm - 8:40pm</td>
+            <td>Round 4 of Level 2</td>
+        </tr>
+        <tr>
+            <td>8:40pm - 8:50pm</td>
+            <td>Result debrief and invite team for sharing their business decision</td>
+        </tr>
+        <tr>
+            <td>8:50pm - 9:05pm</td>
+            <td>Round 5 of Level 2</td>
+        </tr>
+        <tr>
+            <td>9:05pm - 9:15pm</td>
+            <td>Final Result Review</td>
+        </tr>
+        <tr>
+            <td>9:15pm - 9:20pm</td>
+            <td>Summary</td>
+        </tr>
+    </table>
+</body>
+</html>
